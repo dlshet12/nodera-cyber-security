@@ -1,0 +1,54 @@
+
+body {
+  margin: 0;
+}
+/* .custom-marker {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.marker-wrapper {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 4px solid;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 15px currentColor;
+}
+
+.marker-inner {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 16px;
+}
+
+.map-wrapper {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+}
+
+.map-container {
+  height: 100%;
+  width: 100%;
+  filter: brightness(0.8) contrast(1.2);
+}
+
+.map-overlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+      circle at center,
+      rgba(90, 0, 150, 0.2),
+      rgba(20, 0, 40, 0.6)
+    );
+  pointer-events: none;
+} */
